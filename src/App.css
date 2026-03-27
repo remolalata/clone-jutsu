@@ -1,0 +1,168 @@
+.app {
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  padding: 32px 20px;
+  background:
+    radial-gradient(circle at top, rgba(251, 146, 60, 0.18), transparent 32%),
+    linear-gradient(160deg, #fff7ed 0%, #fffbeb 45%, #ffffff 100%);
+}
+
+.panel {
+  width: min(100%, 1080px);
+  display: grid;
+  gap: 20px;
+}
+
+.copy {
+  display: grid;
+  gap: 8px;
+}
+
+.eyebrow {
+  margin: 0;
+  color: #c2410c;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.copy h1 {
+  margin: 0;
+  color: #111827;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  line-height: 0.95;
+}
+
+.description {
+  max-width: 62ch;
+  margin: 0;
+  color: #374151;
+}
+
+.statusRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+
+.status,
+.count,
+.error {
+  width: fit-content;
+  padding: 10px 14px;
+  border-radius: 999px;
+  font-size: 0.95rem;
+}
+
+.status {
+  color: #7c2d12;
+  background: rgba(255, 237, 213, 0.85);
+}
+
+.count {
+  color: #1f2937;
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(17, 24, 39, 0.08);
+}
+
+.error {
+  margin: 0;
+  color: #991b1b;
+  background: rgba(254, 226, 226, 0.9);
+}
+
+.registrationPanel {
+  display: grid;
+  gap: 12px;
+}
+
+.registerButton {
+  width: fit-content;
+  border: 0;
+  border-radius: 999px;
+  padding: 12px 18px;
+  background: #0f172a;
+  color: #f8fafc;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.registerButton:hover {
+  background: #1e293b;
+}
+
+.registrationStatus {
+  margin: 0;
+  color: #374151;
+}
+
+.recordedSign {
+  display: grid;
+  gap: 10px;
+  padding: 16px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.78);
+  border: 1px solid rgba(15, 23, 42, 0.08);
+}
+
+.recordedSign h2 {
+  margin: 0;
+  color: #111827;
+  font-size: 1rem;
+}
+
+.recordedSign pre {
+  margin: 0;
+  overflow-x: auto;
+  padding: 14px;
+  border-radius: 14px;
+  background: #0f172a;
+  color: #e2e8f0;
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+
+.cameraFrame {
+  position: relative;
+  overflow: hidden;
+  border-radius: 28px;
+  background:
+    linear-gradient(180deg, rgba(15, 23, 42, 0.04), rgba(15, 23, 42, 0.12)),
+    #0f172a;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  box-shadow:
+    0 20px 50px rgba(15, 23, 42, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.3);
+  aspect-ratio: 16 / 9;
+}
+
+.cameraFeed {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.sceneCanvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+@media (max-width: 720px) {
+  .app {
+    padding: 20px 14px;
+  }
+
+  .cameraFrame {
+    border-radius: 20px;
+  }
+}
